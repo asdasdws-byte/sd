@@ -7,6 +7,20 @@
     <link rel="icon" href="https://img.icons8.ru/?size=64&id=WTePMdwW020J&format=png" type="image/png">
 <link rel="stylesheet" href="style.css">
 </head>
+<div class="welcome-overlay" id="welcome">
+    <div class="welcome-window">
+        <div class="welcome-icon">👋</div>
+        <h2>Добро пожаловать!</h2>
+        <p>Рады видеть тебя на нашем сайте! Здесь ты найдёшь современные решения для своих проектов.</p>
+        <button onclick="closeWelcome()">Начать</button>
+    </div>
+</div>
+
+<script>
+function closeWelcome() {
+    document.getElementById("welcome").classList.add("hide");
+}
+</script>    
 <body>
 
     <header>
